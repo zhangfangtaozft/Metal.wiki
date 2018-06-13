@@ -12,3 +12,4 @@
 * [Metal入门资料006-MetalKit第五部分](https://github.com/zhangfangtaozft/Metal/wiki/Metal%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99006-MetalKit%E7%AC%AC%E4%BA%94%E9%83%A8%E5%88%86)
 * [Metal入门资料007-MetalKit第六部分](https://github.com/zhangfangtaozft/Metal/wiki/Metal%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99007-MetalKit%E7%AC%AC%E5%85%AD%E9%83%A8%E5%88%86)
 * [Metal入门资料008-MetalKit第七部分](https://github.com/zhangfangtaozft/Metal/wiki/Metal%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99008-MetalKit%E7%AC%AC%E4%B8%83%E9%83%A8%E5%88%86)
+* [Metal入门资料009-MetalKit第八部分](https://github.com/zhangfangtaozft/Metal/wiki/Metal%E5%85%A5%E9%97%A8%E8%B5%84%E6%96%99009-MetalKit%E7%AC%AC%E5%85%AB%E9%83%A8%E5%88%86)
